@@ -2,6 +2,6 @@
 
 Halloween is coming so here is the [[Halloween costumes]]
 
-**BIOINFORMATICS*
+**BIOINFORMATICS**
 
 How to [[install bioinf tools]]
